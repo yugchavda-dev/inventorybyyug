@@ -1,0 +1,7 @@
+{
+  "name": "ElectraStock Pro (inventory management)",
+  "description": "Professional real-world inventory and profit management system for electronics stores featuring barcode scanning, multi-user roles, and deep analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
